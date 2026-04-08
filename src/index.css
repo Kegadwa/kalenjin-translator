@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 37 87% 96%;
+    --foreground: 18 38% 12%;
+
+    --card: 37 87% 96%;
+    --card-foreground: 18 38% 12%;
+
+    --popover: 37 87% 96%;
+    --popover-foreground: 18 38% 12%;
+
+    --primary: 16 87% 41%;
+    --primary-foreground: 37 87% 96%;
+
+    --secondary: 37 78% 56%;
+    --secondary-foreground: 18 38% 12%;
+
+    --muted: 33 30% 88%;
+    --muted-foreground: 18 20% 40%;
+
+    --accent: 135 16% 55%;
+    --accent-foreground: 18 38% 12%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 37 87% 96%;
+
+    --border: 33 25% 82%;
+    --input: 33 25% 82%;
+    --ring: 16 87% 41%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 37 87% 96%;
+    --sidebar-foreground: 18 38% 12%;
+    --sidebar-primary: 16 87% 41%;
+    --sidebar-primary-foreground: 37 87% 96%;
+    --sidebar-accent: 33 30% 88%;
+    --sidebar-accent-foreground: 18 38% 12%;
+    --sidebar-border: 33 25% 82%;
+    --sidebar-ring: 16 87% 41%;
+  }
+
+  .dark {
+    --background: 18 38% 8%;
+    --foreground: 37 87% 96%;
+
+    --card: 18 30% 12%;
+    --card-foreground: 37 87% 96%;
+
+    --popover: 18 30% 12%;
+    --popover-foreground: 37 87% 96%;
+
+    --primary: 37 78% 56%;
+    --primary-foreground: 18 38% 12%;
+
+    --secondary: 16 87% 41%;
+    --secondary-foreground: 37 87% 96%;
+
+    --muted: 18 20% 18%;
+    --muted-foreground: 33 20% 60%;
+
+    --accent: 135 16% 40%;
+    --accent-foreground: 37 87% 96%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 37 87% 96%;
+
+    --border: 18 20% 20%;
+    --input: 18 20% 20%;
+    --ring: 37 78% 56%;
+
+    --sidebar-background: 18 38% 8%;
+    --sidebar-foreground: 37 87% 96%;
+    --sidebar-primary: 37 78% 56%;
+    --sidebar-primary-foreground: 18 38% 12%;
+    --sidebar-accent: 18 20% 18%;
+    --sidebar-accent-foreground: 37 87% 96%;
+    --sidebar-border: 18 20% 20%;
+    --sidebar-ring: 37 78% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+}
